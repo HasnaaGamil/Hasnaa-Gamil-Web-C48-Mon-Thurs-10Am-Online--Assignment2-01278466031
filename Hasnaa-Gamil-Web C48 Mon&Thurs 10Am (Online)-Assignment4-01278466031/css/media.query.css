@@ -1,0 +1,152 @@
+
+@media (min-width: 640px) {
+    #articles .content .left .heading span {
+        display: inline
+    }
+}
+
+@media (min-width: 768px) {
+
+    #articles .content {
+        flex-wrap: nowrap;
+    }
+
+    #articles .content .left {
+        flex: 2;
+    }
+
+    #articles .content .left .article {
+        flex-flow: row nowrap;
+    }
+
+    #articles .content .left .article .article-data {
+
+        flex: 5;
+    }
+
+    #articles .content .left .article .article-data .info {
+        flex-flow: row nowrap;
+
+    }
+
+    #articles .content .right {
+        flex: 1;
+        position: sticky;
+    }
+
+    #footer .content .top .categories {
+        flex: 1;
+    }
+
+    #footer .content .top .right {
+        flex: 3;
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        width: 85%;
+    }
+
+    #hero .content {
+        flex-flow: row nowrap;
+    }
+
+    #hero .left {
+        width: 45%
+    }
+
+    #hero .right {
+        width: 45%
+    }
+
+    #hero .right div {
+        transform: rotate(2deg);
+    }
+
+    #hero .right div:hover {
+
+        transform: rotate(2deg)translate(-2px, -2px);
+
+    }
+    #hero p::after{
+
+    content: "";
+    width: 112px;
+    height: 112px;
+    background-color: #E9E491;
+    position: absolute;
+    bottom: -100px;
+    right: 80px;
+    z-index: -1;
+    transform: rotate(45deg);
+    
+}
+
+
+    #authors .content .author .inner {
+        width: 50%
+    }
+
+    #community .content .joining {
+        flex-wrap: nowrap;
+    }
+
+    #community .content .joining .left {
+        width: 50%;
+    }
+
+    #community .content .joining .right {
+        width: 50%;
+    }
+
+    #footer .content .top .left {
+        flex: 2;
+    }
+
+    #footer .content .top .categories {
+        flex: 1;
+    }
+
+    #footer .content .top .right {
+        flex: 2;
+    }
+}
+
+@media (min-width: 1280px) {
+    #navbar .section-name {
+        display: flex;
+    }
+
+    #navbar button.subscribe {
+
+        display: flex;
+    }
+
+    #navbar .hamburger {
+        display: none;
+    }
+    #authors .content .author {
+        flex-wrap: nowrap;
+    }
+
+    #authors .content .author .inner {
+        width: 50%
+    }
+
+    #footer .content .bottom {
+        display: flex;
+        flex-wrap: nowrap;
+    }
+
+    #footer .content .bottom p {
+        width: 50%;
+        text-align: start;
+    }
+
+    #footer .content .bottom div {
+        width: 50%;
+        justify-content: end;
+
+    }
+}

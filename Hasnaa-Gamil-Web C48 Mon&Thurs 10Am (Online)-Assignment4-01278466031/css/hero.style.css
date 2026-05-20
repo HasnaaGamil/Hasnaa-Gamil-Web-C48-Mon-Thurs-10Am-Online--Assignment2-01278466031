@@ -1,0 +1,156 @@
+#hero {
+    padding-block: 144px 64px;
+    border: 1.6px solid black;
+    background-color: #FFF085;
+    position: relative;
+    
+}
+
+#hero::after {
+    content: "";
+    width: 96px;
+    height: 96px;
+    background-color: #FFDC7D;
+    position: absolute;
+    top: 160px;
+    right: 80px;
+    z-index: 0;
+    transform: rotate(45deg);
+
+}
+
+#hero::before {
+    content: "";
+    width: 128px;
+    height: 128px;
+    background-color: #E5D877;
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    z-index: 0;
+    transform: rotate(12deg);
+
+}
+
+#hero .content {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: space-between;
+    padding-inline: 32px;
+    z-index: 5;
+    
+}
+
+#hero .left {
+    display: flex;
+    flex-direction: column;
+    width:100%;
+    z-index: 5;
+
+
+}
+
+#hero .header {
+    font-size: 68px;
+    font-weight: 900;
+    text-shadow: 3px 3px 0px black;
+
+}
+
+#hero .header.color-red {
+    color: #E7000B;
+
+    text-shadow: #E7000B;
+}
+
+#hero .header.color-blue {
+    color: #155DFC;
+
+    text-shadow: #155DFC;
+}
+
+#hero p {
+
+    font-size: 24px;
+    font-weight: 500;
+    border: 1.6px solid black;
+    padding: 16px;
+    background-color: white;
+    box-shadow: 3px 3px 0 black;
+    margin-block: 32px;
+    position: relative;
+}
+
+
+#hero .trend-box {
+    font-size: 14px;
+    font-weight: 700;
+    border: 1.6px solid black;
+    padding: 8px 16px;
+    color: white;
+    background-color: black;
+    box-shadow: 3px 3px 0 black;
+    align-self: flex-start;
+    transform: rotate(-2deg);
+    margin-bottom: 24px;
+}
+
+#hero .buttons {
+    display: flex;
+    align-self: flex-start;
+    margin-top: 16px;
+    margin-bottom: 32px;/**/
+}
+
+#hero .white-button {
+    margin-left: 15px;
+    color: black;
+    background-color: white;
+
+}
+
+#hero .right {
+    width: 100%;/**/
+    position: relative;
+    align-self: center;
+    z-index: 5;
+}
+
+#hero .right div {
+    height: 384px;
+    border: 4px solid black;
+    box-shadow: 6px 6px 0 black;
+    /* transform: rotate(2deg); */
+    transition: 0.3s;
+
+}
+
+#hero .right div:hover {
+
+    transform: rotate(2deg)translate(-2px, -2px);
+
+}
+
+#hero .right img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+
+}
+
+#hero .right span {
+    background-color: red;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 16px;
+    color: white;
+    border: 1.6px solid black;
+    box-shadow: 3px 3px 0 black;
+    position: absolute;
+    top: -16px;
+    right: -16px;
+    z-index: 100;
+    transform: rotate(12deg);
+
+}
